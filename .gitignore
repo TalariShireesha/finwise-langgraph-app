@@ -1,0 +1,26 @@
+# virtual environment
+.venv/
+
+# python cache
+__pycache__/
+*.pyc
+
+# local data / cache
+*.sqlite
+*.db
+*.log
+
+# Streamlit cache
+.streamlit/
+
+# dotenv secrets
+.env
+.env.*
+
+# VSCode stuff
+.vscode/
+
+# pyproject build stuff
+dist/
+build/
+*.egg-info/

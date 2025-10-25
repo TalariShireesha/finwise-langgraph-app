@@ -1,0 +1,19 @@
+[project]
+name = "fintech_langgraph"
+version = "0.1.0"
+description = "Fintech application using LangGraph"
+requires-python = ">=3.8"
+dependencies = [
+    "langchain",
+    "langchain-openai",
+    "langchain-community",
+    "chromadb",
+    "streamlit",
+    "python-dotenv",
+    "yfinance",
+    "sqlalchemy"
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

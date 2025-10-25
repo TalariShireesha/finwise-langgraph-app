@@ -1,0 +1,29 @@
+
+%%{init: {'theme': 'base', 'themeVariables': {
+  'primaryColor': '#ffffff',
+  'primaryTextColor': '#4B0082',
+  'lineColor': '#5D3FD3',
+  'fontFamily': 'monospace'
+}}}%%
+%%{init: {'flowchart': {'curve': 'linear'}}}%%
+graph TD;
+	__start__([<p>__start__</p>]):::first
+	SQL(SQL)
+	KB(KB)
+	REPL(REPL)
+	Tavily(Tavily)
+	Stock(Stock)
+	Combine(Combine)
+	Final(Final)
+	__end__([<p>__end__</p>]):::last
+	Combine --> Final;
+	Final --> __end__;
+	KB --> REPL;
+	REPL --> Tavily;
+	SQL --> KB;
+	Stock --> Combine;
+	Tavily --> Stock;
+	__start__ --> SQL;
+	classDef default fill:#f2f0ff,line-height:1.2
+	classDef first fill-opacity:0
+	classDef last fill:#bfb6fc
